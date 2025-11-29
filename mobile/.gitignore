@@ -1,0 +1,28 @@
+# --- GENEL ---
+node_modules/
+npm-debug.log
+.DS_Store
+.env
+
+# --- BACKEND ---
+backend/dist/
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# --- MOBILE (EXPO & REACT NATIVE) ---
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/*.jks
+mobile/*.keystore
+mobile/android/app/build/
+mobile/android/.gradle/
+mobile/ios/Pods/
+mobile/ios/build/
+
+# --- DOCKER & DATABASE ---
+postgres_data/
+
+# --- IDE ---
+.vscode/
+.idea/

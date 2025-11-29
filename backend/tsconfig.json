@@ -1,0 +1,21 @@
+{
+    "compilerOptions": {
+        /* Temel Ayarlar */
+        "target": "es2016", /* Çıktı hangi JS versiyonu olsun? (Modern Node.js için es2016 uygundur) */
+        "module": "commonjs", /* Node.js'in standart modül sistemi */
+        "rootDir": "./src", /* Bizim kodlarımız nerede? */
+        "outDir": "./dist", /* Derlenmiş JS dosyaları nereye gitsin? */
+        "esModuleInterop": true, /* Farklı modül sistemlerinin uyumlu çalışması için */
+        "forceConsistentCasingInFileNames": true, /* Dosya isimlerinde büyük/küçük harf duyarlılığı */
+        /* 🔥 TİP GÜVENLİĞİ (STRICT MODE) */
+        "strict": true, /* Tüm katı kuralları açar (noImplicitAny vb.) */
+        "noImplicitAny": true, /* Tipi belli olmayan 'any' değişkenlere izin verme */
+        "skipLibCheck": true /* Kütüphane dosyalarını kontrol edip vakit kaybetme */
+    },
+    "include": [
+        "src/**/*"
+    ], /* Sadece src içindekileri derle */
+    "exclude": [
+        "node_modules"
+    ] /* node_modules klasörüne dokunma */
+}
